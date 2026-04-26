@@ -1,0 +1,54 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Environment variables
+
+.env
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Database
+
+*.db
+*.sqlite3
+
+# Attendance files (optional - if you don’t want to upload data)
+
+attendance/*.csv
+
+# Face data (sensitive data - recommended to ignore)
+
+data/
+
+# Build files
+
+build/
+dist/
+*.egg-info/
+
+
